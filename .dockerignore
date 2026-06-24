@@ -1,0 +1,11 @@
+.git
+.cache
+bin
+dist
+tmp
+coverage.out
+*.test
+.DS_Store
+.env
+.env.*
+postgres_data
